@@ -1,0 +1,78 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "compressor-app"
+description = "Official Python SDK for the Compressor API (compressor.app)"
+readme = "README.md"
+dynamic = ["version"]
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Compressor" }]
+keywords = ["compressor", "compression", "image", "video", "audio", "pdf", "api", "sdk"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Typing :: Typed",
+]
+dependencies = ["httpx>=0.25,<1"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+    "ruff>=0.6",
+    "mypy>=1.11,<2",
+    "build>=1.2",
+]
+
+[project.urls]
+Homepage = "https://compressor.app"
+Documentation = "https://compressor.app/docs/api/getting-started"
+Repository = "https://github.com/compressor-app/compressor-python"
+Changelog = "https://github.com/compressor-app/compressor-python/blob/main/CHANGELOG.md"
+
+[tool.hatch.version]
+path = "src/compressor_app/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/compressor_app"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/README.md", "/CHANGELOG.md", "/LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+target-version = "py39"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+# The code uses typing.Optional/Dict/... throughout, so that annotations which
+# are evaluated at runtime (TypedDicts, aliases) stay valid on Python 3.9.
+ignore = ["UP006", "UP007", "UP035", "UP045"]
+
+[tool.mypy]
+python_version = "3.9"
+strict = true
+files = ["src"]
+
+# httpx imports anyio. On a newer interpreter the installed anyio uses syntax
+# that is not valid for python_version 3.9, so do not analyze its source.
+[[tool.mypy.overrides]]
+module = ["anyio", "anyio.*"]
+follow_imports = "skip"
