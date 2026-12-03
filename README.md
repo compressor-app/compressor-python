@@ -8,6 +8,10 @@ Compress, convert and resize images, video, audio, documents and other files.
 - Retries, idempotency keys and job polling built in
 - One dependency: [httpx](https://www.python-httpx.org)
 
+[Documentation](https://compressor.app/docs/api/getting-started) · [SDK guide](https://compressor.app/docs/api/sdks) · [OpenAPI description](https://compressor.app/openapi.yaml) · [API keys](https://app.compressor.app) · [Help](https://compressor.app/help)
+
+> **Status:** 0.1.0, a pre-release. It is not on PyPI yet, and the interface may still change before 1.0.0.
+
 ## Install
 
 ```sh
@@ -357,6 +361,31 @@ python -m venv .venv
 .venv/bin/ruff check .
 .venv/bin/mypy --strict src
 ```
+
+## API documentation
+
+The SDK follows the API one to one, so the API documentation is also the reference for every option:
+
+| Topic | Page |
+| --- | --- |
+| Uploading a file | [File Upload](https://compressor.app/docs/api/requests/file-upload) |
+| Processing a file from a URL | [File Fetch](https://compressor.app/docs/api/requests/file-fetch) |
+| Results and errors | [Response Format](https://compressor.app/docs/api/responses/response-format) |
+| Background jobs | [Async Processing](https://compressor.app/docs/api/async-workflows/async-processing), [Polling](https://compressor.app/docs/api/async-workflows/polling) |
+| Webhooks and signatures | [Webhooks](https://compressor.app/docs/api/async-workflows/webhooks) |
+| Images, video, audio, documents | [Images](https://compressor.app/docs/api/processing/images), [Video](https://compressor.app/docs/api/processing/video), [Audio](https://compressor.app/docs/api/processing/audio), [Documents](https://compressor.app/docs/api/processing/documents) |
+| Saving results to your own bucket | [External Storage](https://compressor.app/docs/api/storage/aws-s3) |
+
+## Other SDKs
+
+- [Node.js / TypeScript](https://github.com/compressor-app/compressor-node)
+- [PHP](https://github.com/compressor-app/compressor-php)
+
+Any other language can call the API directly; see the [documentation](https://compressor.app/docs/api/getting-started) or generate a client from the [OpenAPI description](https://compressor.app/openapi.yaml).
+
+## Support
+
+Questions and bug reports are welcome in this repository's issues, or through the [Help Center](https://compressor.app/help). When reporting a failed request, include the request ID from the error.
 
 ## License
 
