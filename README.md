@@ -381,6 +381,7 @@ The SDK follows the API one to one, so the API documentation is also the referen
 - [Node.js / TypeScript](https://github.com/compressor-app/compressor-node)
 - [PHP](https://github.com/compressor-app/compressor-php)
 - [Go](https://github.com/compressor-app/compressor-go)
+- [Ruby](https://github.com/compressor-app/compressor-ruby)
 
 Any other language can call the API directly; see the [documentation](https://compressor.app/docs/api/getting-started) or generate a client from the [OpenAPI description](https://compressor.app/openapi.yaml).
 
