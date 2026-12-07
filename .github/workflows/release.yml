@@ -8,12 +8,16 @@ name: Release
 on:
   push:
     branches: [main]
+  # By hand, on main: publishes the version main is at. For a version that is tagged but was
+  # never published, such as the first one.
+  workflow_dispatch:
 
 permissions: {}
 
 jobs:
   release:
     name: Release PR
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -28,7 +32,7 @@ jobs:
   publish:
     name: Publish to PyPI
     needs: release
-    if: needs.release.outputs.release_created == 'true'
+    if: ${{ !cancelled() && !failure() && (github.event_name == 'workflow_dispatch' || needs.release.outputs.release_created == 'true') }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
