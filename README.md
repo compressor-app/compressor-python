@@ -1,5 +1,7 @@
 # Compressor Python SDK
 
+[![PyPI](https://img.shields.io/pypi/v/compressor-app.svg)](https://pypi.org/project/compressor-app/) [![Python versions](https://img.shields.io/pypi/pyversions/compressor-app.svg)](https://pypi.org/project/compressor-app/) [![CI](https://github.com/compressor-app/compressor-python/actions/workflows/ci.yml/badge.svg)](https://github.com/compressor-app/compressor-python/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 The official Python SDK for the [Compressor API](https://compressor.app/docs/api/getting-started).
 Compress, convert and resize images, video, audio, documents and other files.
 
@@ -9,8 +11,6 @@ Compress, convert and resize images, video, audio, documents and other files.
 - One dependency: [httpx](https://www.python-httpx.org)
 
 [Documentation](https://compressor.app/docs/api/getting-started) · [SDK guide](https://compressor.app/docs/api/sdks) · [OpenAPI description](https://compressor.app/openapi.yaml) · [API keys](https://app.compressor.app) · [Help](https://compressor.app/help)
-
-> **Status:** 0.1.0, a pre-release. It is not on PyPI yet, and the interface may still change before 1.0.0.
 
 ## Install
 
