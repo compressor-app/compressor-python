@@ -166,7 +166,7 @@ client.fetch(
 )
 ```
 
-Verify each delivery with the webhook signing secret from the API Keys page of
+Verify each delivery with the webhook signing secret from the Webhooks page of
 the dashboard. `webhooks.verify` needs no client and no API key. Pass it the
 raw request body, exactly as received.
 
