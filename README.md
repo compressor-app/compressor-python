@@ -10,7 +10,7 @@ Compress, convert and resize images, video, audio, documents and other files.
 - Retries, idempotency keys and job polling built in
 - One dependency: [httpx](https://www.python-httpx.org)
 
-[Documentation](https://compressor.app/docs/api/getting-started) · [SDK guide](https://compressor.app/docs/api/sdks) · [OpenAPI description](https://compressor.app/openapi.yaml) · [API keys](https://app.compressor.app) · [Help](https://compressor.app/help)
+[Overview and recipes](https://compressor.app/integrations/python) · [Documentation](https://compressor.app/docs/api/getting-started) · [SDK guide](https://compressor.app/docs/api/sdks) · [OpenAPI description](https://compressor.app/openapi.yaml) · [API keys](https://app.compressor.app) · [Help](https://compressor.app/help)
 
 ## Install
 
