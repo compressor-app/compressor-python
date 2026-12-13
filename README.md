@@ -2,6 +2,8 @@
 
 [![PyPI](https://img.shields.io/pypi/v/compressor-app.svg)](https://pypi.org/project/compressor-app/) [![Python versions](https://img.shields.io/pypi/pyversions/compressor-app.svg)](https://pypi.org/project/compressor-app/) [![CI](https://github.com/compressor-app/compressor-python/actions/workflows/ci.yml/badge.svg)](https://github.com/compressor-app/compressor-python/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+> **Try Compressor free.** Every account starts with 200 MB of compression and full API access. No credit card needed. [Create a free account](https://app.compressor.app/signup?utm_source=github&utm_medium=readme&utm_campaign=compressor-python)
+
 The official Python SDK for the [Compressor API](https://compressor.app/docs/api/getting-started).
 Compress, convert and resize images, video, audio, documents and other files.
 
